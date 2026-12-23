@@ -113,6 +113,7 @@ defineProps({
 
         img {
             height: 175px;
+            object-fit: contain;
             border-top-left-radius: 10px;
             border-top-right-radius: 10px;
         }
@@ -162,7 +163,7 @@ defineProps({
             border-radius: 15px;
             align-self: center;
             max-height: 190px;
-            width: 100%;
+            max-width: 100%;
         }
 
         .td-p-info {
@@ -238,6 +239,7 @@ defineProps({
                 display: flex;
                 max-height: 100%;
                 border-radius: 15px;
+                width: 100%;
                 height: 34vh;
                 object-fit: contain;
             }

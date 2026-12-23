@@ -70,6 +70,7 @@ defineProps({
 }
 
 img {
+    object-fit: contain;
     min-height: 50px;
     max-height: 275px;
 }

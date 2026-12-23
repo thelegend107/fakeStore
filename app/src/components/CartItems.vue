@@ -74,6 +74,7 @@ const currency = new Intl.NumberFormat('en-US', { style: 'currency', currency: '
         border-radius: 15px;
         height: 90px;
         width: 150px;
+        object-fit: contain;
     }
 
     .cartItem-qty {
